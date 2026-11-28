@@ -1,0 +1,7 @@
+.env
+.env.*
+tokens.json
+device.json
+*.har
+*realm-export*.json
+__pycache__/
