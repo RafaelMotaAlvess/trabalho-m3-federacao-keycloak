@@ -1,0 +1,5 @@
+2026-11-28T15:12:30-03:00
+NAME                         IMAGE                              COMMAND                  SERVICE       CREATED              STATUS              PORTS
+m3-federacao-idp-univali-1   quay.io/keycloak/keycloak:26.8.2   "/opt/keycloak/bin/k…"   idp-univali   About a minute ago   Up About a minute   8080/tcp, 8443/tcp, 9000/tcp, 0.0.0.0:8081->8081/tcp, [::]:8081->8081/tcp
+m3-federacao-kc-portal-1     quay.io/keycloak/keycloak:26.8.2   "/opt/keycloak/bin/k…"   kc-portal     About a minute ago   Up About a minute   8443/tcp, 0.0.0.0:8080->8080/tcp, [::]:8080->8080/tcp, 9000/tcp
+quay.io/keycloak/keycloak@sha256:7e66a96e4739239070aeaf72e4c5decf0f7f682cfc725b9f7ea2b336eaba38b3
