@@ -34,13 +34,17 @@ Se algum programa não resolver `idp.localhost` ou `broker.localhost`, inclua no
 
 | Serviço | URL | Administrador |
 |---|---|---|
-| IdP de origem (Universidade) | http://idp.localhost:8081/admin | admin / admin-idp |
-| Broker (Portal Parceiro) | http://broker.localhost:8080/admin | admin / admin-broker |
+| IdP de origem (Universidade) | http://idp.localhost:8081/admin | admin / senha definida no `.env` |
+| Broker (Portal Parceiro) | http://broker.localhost:8080/admin | admin / senha definida no `.env` |
 | IdP alternativo (opcional) | http://mock.localhost:8082/default/.well-known/openid-configuration | sem cadastro |
 
 ## Subir e derrubar
 
+Antes de iniciar em uma instalação nova, copie `.env.example` para `.env` e defina as senhas locais. O arquivo `.env` é ignorado pelo Git.
+
 ```bash
+cp .env.example .env
+# Edite .env e substitua os marcadores por senhas locais.
 docker compose up -d                            # os dois Keycloaks (aguarde ~40 s)
 docker compose --profile alternativo up -d      # (opcional) inclui o IdP alternativo
 docker compose logs -f kc-portal                # acompanhar logs (eventos de login aparecem aqui)

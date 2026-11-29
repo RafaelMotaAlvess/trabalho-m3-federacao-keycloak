@@ -25,7 +25,7 @@ services:
     command: start-dev --http-port=8081
     environment:
       KC_BOOTSTRAP_ADMIN_USERNAME: ${IDP_ADMIN_USER:-admin}
-      KC_BOOTSTRAP_ADMIN_PASSWORD: ${IDP_ADMIN_PASSWORD:-admin-idp}
+      KC_BOOTSTRAP_ADMIN_PASSWORD: ${IDP_ADMIN_PASSWORD:?Defina IDP_ADMIN_PASSWORD no arquivo .env}
       KC_HOSTNAME: http://idp.localhost:8081
       KC_HEALTH_ENABLED: "true"
     ports:
@@ -41,7 +41,7 @@ services:
     command: start-dev --http-port=8080
     environment:
       KC_BOOTSTRAP_ADMIN_USERNAME: ${BROKER_ADMIN_USER:-admin}
-      KC_BOOTSTRAP_ADMIN_PASSWORD: ${BROKER_ADMIN_PASSWORD:-admin-broker}
+      KC_BOOTSTRAP_ADMIN_PASSWORD: ${BROKER_ADMIN_PASSWORD:?Defina BROKER_ADMIN_PASSWORD no arquivo .env}
       KC_HOSTNAME: http://broker.localhost:8080
       KC_HEALTH_ENABLED: "true"
     ports:

@@ -67,4 +67,6 @@ IDP=http://idp.localhost:8081/realms/univali/protocol/openid-connect
 for s in a1 b2 c3 d4 e5 f6; do
   curl -s -d client_id=teste-senha -d grant_type=password -d username=bruno -d "password=$s" $IDP/token; echo
 done
-curl -s -d client_id=teste-senha -d grant_type=password -d username=bruno -d 'password=Senha#Bruno2026' $IDP/token; echo
+read -rs -p 'Senha local de bruno: ' SENHA_BRUNO; echo
+curl -s -d client_id=teste-senha -d grant_type=password -d username=bruno --data-urlencode "password=$SENHA_BRUNO" $IDP/token; echo
+unset SENHA_BRUNO
