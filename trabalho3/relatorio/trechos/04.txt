@@ -1,0 +1,3 @@
+curl -s -u "cliente-teste:$SEGREDO" -d scope=openid \
+  -d "code_challenge=$CHALLENGE" \
+  -d code_challenge_method=S256 "$BROKER/auth/device"

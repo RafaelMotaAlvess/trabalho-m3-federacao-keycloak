@@ -1,0 +1,12 @@
+{
+  "data": "2026-11-28T15:39:34.756711-03:00",
+  "alg": "RS256",
+  "kid": "_GCioC68OQzKmvd_TdlNl92hXPg9chTnLflEXuT47ic",
+  "kid_no_jwks_broker": true,
+  "kid_no_jwks_idp": false,
+  "assinatura_rs256_valida": true,
+  "issuer_esperado": true,
+  "audiencia_api_notas": true,
+  "nao_expirado": true,
+  "metodo": "Validação independente em Python com cryptography e chave RSA obtida do JWKS do broker."
+}

@@ -1,7 +1,7 @@
-# Configuração inicial
+# Configuração e validação
 
-Foram criados os realms `univali` e `portal`, os usuários Ana, Bruno e Carla no IdP, os papéis `usuario` e `gestor`, os clientes `portal-broker`, `cliente-teste` e `api-notas` e o provedor `univali` no broker. Também foram configurados mapeadores para matrícula, vínculo, audiência e origem da credencial.
+Os realms `univali` e `portal`, três usuários fictícios, papéis `usuario` e `gestor`, clientes `portal-broker`, `cliente-teste` e `api-notas`, provedor `univali` e mapeadores foram configurados no ambiente local.
 
-A descoberta OIDC do broker respondeu em `/realms/portal/.well-known/openid-configuration` com o issuer `http://broker.localhost:8080/realms/portal`.
+Em 28/11/2026 o login foi testado em Chromium real com os três usuários; a troca de código, userinfo, introspecção e refresh foram testados por requisições HTTP. O fluxo de dispositivo foi concluído com Ana. O arquivo `validacao-automatica.json` registra os resultados sem credenciais ou tokens. A primeira tentativa, anterior a esta validação, usou uma sessão Python e falhou com `cookie_not_found`.
 
-A primeira tentativa automatizada de login usando uma sessão HTTP Python terminou com `cookie_not_found` no broker. A federação e os mapeadores ainda precisam ser testados em navegador, e esta configuração não deve ser considerada validada.
+As capturas com data/hora mostram o estado atual da configuração e os eventos; o trajeto do navegador foi registrado via Chrome DevTools Protocol. As imagens não registram os cliques históricos da configuração. A verificação utilizou automação de navegador e HTTP; não substitui a demonstração ao vivo com os comandos curl.

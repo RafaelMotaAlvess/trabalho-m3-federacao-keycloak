@@ -1,0 +1,68 @@
+{
+  "data": "2026-11-28T20:14:49.595580-03:00",
+  "discovery": {
+    "issuer": "http://broker.localhost:8080/realms/portal",
+    "authorization_endpoint": "http://broker.localhost:8080/realms/portal/protocol/openid-connect/auth",
+    "token_endpoint": "http://broker.localhost:8080/realms/portal/protocol/openid-connect/token",
+    "device_authorization_endpoint": "http://broker.localhost:8080/realms/portal/protocol/openid-connect/auth/device"
+  },
+  "authorization_code": {
+    "state_conferido": true,
+    "access_header": {
+      "alg": "RS256",
+      "typ": "JWT",
+      "kid": "_GCioC68OQzKmvd_TdlNl92hXPg9chTnLflEXuT47ic"
+    },
+    "access_claims": {
+      "iss": "http://broker.localhost:8080/realms/portal",
+      "aud": [
+        "api-notas",
+        "account"
+      ],
+      "matricula": "2026001",
+      "identity_provider": "univali",
+      "realm_access": {
+        "roles": [
+          "offline_access",
+          "default-roles-portal",
+          "usuario",
+          "uma_authorization"
+        ]
+      }
+    },
+    "id_header": {
+      "alg": "RS256",
+      "typ": "JWT",
+      "kid": "_GCioC68OQzKmvd_TdlNl92hXPg9chTnLflEXuT47ic"
+    },
+    "id_claims": {
+      "iss": "http://broker.localhost:8080/realms/portal",
+      "aud": "cliente-teste",
+      "email_verified": false
+    },
+    "access_expires_in": 300,
+    "refresh_expires_in": 1800
+  },
+  "device": {
+    "antes": "authorization_pending",
+    "intervalo": 5,
+    "depois": "tokens recebidos"
+  },
+  "userinfo": {
+    "email_verified": false,
+    "matricula": "2026001",
+    "preferred_username": "ana"
+  },
+  "introspeccao": {
+    "active": true,
+    "aud": [
+      "api-notas",
+      "account"
+    ],
+    "iss": "http://broker.localhost:8080/realms/portal"
+  },
+  "refresh": {
+    "access_token_recebido": true,
+    "expires_in": 300
+  }
+}

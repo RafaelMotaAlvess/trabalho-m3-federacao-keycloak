@@ -1,0 +1,1 @@
+curl -s http://broker.localhost:8080/realms/portal/.well-known/openid-configuration

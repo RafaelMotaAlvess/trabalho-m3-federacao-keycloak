@@ -1,0 +1,4 @@
+curl -s -u "cliente-teste:$SEGREDO" \
+  -d grant_type=urn:ietf:params:oauth:grant-type:device_code \
+  -d "device_code=$DEVICE_CODE" -d "code_verifier=$VERIFIER" \
+  "$BROKER/token"

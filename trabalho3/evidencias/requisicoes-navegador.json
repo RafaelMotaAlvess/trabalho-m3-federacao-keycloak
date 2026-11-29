@@ -1,0 +1,41 @@
+{
+  "data": "2026-11-28T15:35:00.324481-03:00",
+  "coleta": "Chrome DevTools Protocol; query strings e corpos omitidos",
+  "requisicoes": [
+    {
+      "metodo": "GET",
+      "destino": "http://broker.localhost:8080/realms/portal/protocol/openid-connect/auth",
+      "tipo": "Document"
+    },
+    {
+      "metodo": "GET",
+      "destino": "http://broker.localhost:8080/resources/po12v/login/keycloak.v2/js/authChecker.js",
+      "tipo": "Script"
+    },
+    {
+      "metodo": "GET",
+      "destino": "http://idp.localhost:8081/realms/univali/protocol/openid-connect/auth",
+      "tipo": "Document"
+    },
+    {
+      "metodo": "GET",
+      "destino": "http://idp.localhost:8081/resources/d305b/login/keycloak.v2/js/authChecker.js",
+      "tipo": "Script"
+    },
+    {
+      "metodo": "POST",
+      "destino": "http://idp.localhost:8081/realms/univali/login-actions/authenticate",
+      "tipo": "Document"
+    },
+    {
+      "metodo": "GET",
+      "destino": "http://broker.localhost:8080/realms/portal/broker/univali/endpoint",
+      "tipo": "Document"
+    },
+    {
+      "metodo": "GET",
+      "destino": "http://localhost:9999/callback",
+      "tipo": "Document"
+    }
+  ]
+}

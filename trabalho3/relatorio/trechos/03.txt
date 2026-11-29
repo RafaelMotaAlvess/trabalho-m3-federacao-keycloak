@@ -1,0 +1,6 @@
+alg: RS256
+iss: http://broker.localhost:8080/realms/portal
+aud: api-notas, account
+matricula: 2026001
+identity_provider: univali
+realm_access.roles: inclui usuario

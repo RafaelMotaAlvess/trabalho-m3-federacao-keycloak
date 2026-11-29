@@ -1,0 +1,17 @@
+sequenceDiagram
+    participant C as Cliente
+    participant N as Navegador
+    participant B as Broker portal
+    participant I as IdP univali
+    C->>N: Abrir autorização com state e PKCE
+    N->>B: GET /auth
+    B-->>N: Redireciona ao IdP
+    N->>I: Autenticação com senha
+    I-->>N: Redireciona com código do IdP
+    N->>B: Entrega código do IdP
+    B->>I: Troca e valida token
+    I-->>B: Identidade e atributos
+    B-->>N: Callback com código do broker
+    N-->>C: Código e state
+    C->>B: Código, verifier e segredo
+    B-->>C: Access, ID e refresh tokens

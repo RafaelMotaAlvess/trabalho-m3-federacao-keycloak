@@ -1,0 +1,11 @@
+{
+  "ana": {
+    "possui_credencial_senha": false
+  },
+  "bruno": {
+    "possui_credencial_senha": false
+  },
+  "carla": {
+    "possui_credencial_senha": false
+  }
+}

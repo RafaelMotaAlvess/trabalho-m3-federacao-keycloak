@@ -1,0 +1,83 @@
+{
+  "data": "2026-11-28T15:34:38.816071-03:00",
+  "usuarios": {
+    "ana": {
+      "state": [
+        "verificacao"
+      ],
+      "iss": "http://broker.localhost:8080/realms/portal",
+      "aud": [
+        "api-notas",
+        "account"
+      ],
+      "matricula": "2026001",
+      "identity_provider": "univali",
+      "roles": [
+        "offline_access",
+        "default-roles-portal",
+        "usuario",
+        "uma_authorization"
+      ],
+      "email_verified": false,
+      "access_expires_in": 300,
+      "refresh_expires_in": 1800,
+      "userinfo_http": 200,
+      "introspeccao_active": true,
+      "refresh_http": 200
+    },
+    "bruno": {
+      "state": [
+        "verificacao"
+      ],
+      "iss": "http://broker.localhost:8080/realms/portal",
+      "aud": [
+        "api-notas",
+        "account"
+      ],
+      "matricula": "2026002",
+      "identity_provider": "univali",
+      "roles": [
+        "offline_access",
+        "default-roles-portal",
+        "usuario",
+        "uma_authorization"
+      ],
+      "email_verified": false,
+      "access_expires_in": 300,
+      "refresh_expires_in": 1800,
+      "userinfo_http": 200,
+      "introspeccao_active": true,
+      "refresh_http": 200
+    },
+    "carla": {
+      "state": [
+        "verificacao"
+      ],
+      "iss": "http://broker.localhost:8080/realms/portal",
+      "aud": [
+        "api-notas",
+        "account"
+      ],
+      "matricula": "9000001",
+      "identity_provider": "univali",
+      "roles": [
+        "offline_access",
+        "default-roles-portal",
+        "usuario",
+        "gestor",
+        "uma_authorization"
+      ],
+      "email_verified": false,
+      "access_expires_in": 300,
+      "refresh_expires_in": 1800,
+      "userinfo_http": 200,
+      "introspeccao_active": true,
+      "refresh_http": 200
+    }
+  },
+  "device": {
+    "antes": "authorization_pending",
+    "intervalo": 5,
+    "depois": "tokens recebidos"
+  }
+}

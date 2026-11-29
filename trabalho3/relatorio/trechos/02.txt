@@ -1,0 +1,4 @@
+curl -s -u "cliente-teste:$SEGREDO" \
+  -d grant_type=authorization_code -d "code=$CODE" \
+  -d "redirect_uri=http://localhost:9999/callback" \
+  -d "code_verifier=$VERIFIER" "$BROKER/token"

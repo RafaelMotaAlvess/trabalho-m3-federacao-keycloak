@@ -1,0 +1,12 @@
+# Respostas locais podem conter tokens e códigos de curta duração.
+tokens.json
+device.json
+.env
+.env.*
+!.env.example
+apresentacao/node_modules/
+apresentacao/dist/
+apresentacao/.slidev/
+
+# Capturas de execuções anteriores; o relatório utiliza as imagens validadas.
+evidencias/capturas/

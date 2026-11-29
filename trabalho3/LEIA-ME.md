@@ -70,3 +70,15 @@ python ferramentas/oidc_lab.py adulterar   "<token>" '{"matricula":"2026002"}'
 Ambiente exclusivamente local. Não aponte as técnicas do roteiro para sistemas de terceiros.
 
 Versões testadas pelo professor em 23/11/2026: Keycloak 26.8.2, curl 8, Python 3.12, mock-oauth2-server 2.1.10.
+
+## Entregáveis e validação desta equipe
+
+- `entrega/m3-relatorio.pdf`: relatório com os resultados efetivamente observados e pendências.
+- `entrega/realms-parcial.zip`: exportações parciais de `univali` e `portal`, com clientes, papéis e grupos.
+- `relatorio/relatorio.md` e `relatorio/sequencia.mmd`: texto e diagrama editáveis.
+- `evidencias/validacao-automatica.json`: resultados sanitizados dos testes com os três usuários.
+- `apresentacao/README.md`: roteiro de demonstração.
+
+As exportações parciais mascaram segredos e não incluem usuários. Para reconstruir uma instalação, recrie usuários e senhas e configure novamente os segredos correspondentes dos clientes e do provedor; não publique credenciais nem tokens. A configuração atual persiste nos volumes Docker existentes. Não execute `docker compose down -v` se quiser preservá-la.
+
+Antes da entrega, conferir o quadro de participação e revisar as capturas com data e hora, incluindo o registro sanitizado do DevTools. O arquivo `comandos_curl.sh` deve ser executado por blocos: obtenha os segredos nos consoles e mantenha-os somente na sessão local; `tokens.json` e `device.json` são ignorados pelo Git.

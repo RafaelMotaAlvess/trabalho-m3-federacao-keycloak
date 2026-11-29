@@ -1,0 +1,12 @@
+digraph DFD {
+  graph [rankdir=LR, bgcolor="white", nodesep=0.25, ranksep=0.7, pad=0.2, fontname="Arial", fontsize=16, compound=true, splines=ortho];
+  node [shape=box, style="rounded,filled", color="#26364a", fillcolor="white", fontname="Arial", fontsize=15, margin="0.16,0.11"];
+  edge [color="#32465c", arrowsize=.8, fontname="Arial", fontsize=11];
+  subgraph cluster_cliente {label="Dispositivo do usuário"; color="#52677d"; style="rounded,dashed"; u [label="Usuário"]; n [label="Navegador"]; c [label="Cliente / curl"]; u -> n [label=" interação"]; n -> c [style=invis];}
+  subgraph cluster_portal {label="Domínio do parceiro"; color="#52677d"; style="rounded,dashed"; b [label="Broker\nrealm portal"]; a [label="API representada\napi-notas"]; s [label="Contas e sessões", shape=cylinder]; b -> s [label=" lê / grava"]; a -> b [label=" introspecção"];}
+  subgraph cluster_univ {label="Domínio da Universidade"; color="#52677d"; style="rounded,dashed"; i [label="IdP\nrealm univali"]; d [label="Usuários e credenciais",shape=cylinder]; i -> d [label=" consulta"];}
+  n -> b [label=" login / redirects"];
+  c -> b [label=" código / tokens"];
+  b -> i [label=" federação OIDC",dir=both];
+  c -> a [label=" access token"];
+}
