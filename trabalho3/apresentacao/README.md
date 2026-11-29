@@ -1,16 +1,19 @@
-# Estrutura da apresentação — Trabalho M3
+# Demonstração dos fluxos
 
-Equipe: Rafael, Breno, Nilson e Kauan. Tempo máximo: 15 minutos, seguido de perguntas. Todos apresentam; a divisão abaixo é uma sugestão para o ensaio.
+Os scripts desta pasta usam o ambiente local descrito em `../LEIA-ME.md`. Execute-os a partir da pasta `trabalho3`, com os dois servidores ativos e o realm `portal` configurado.
 
-1. **Capa e objetivo** (Rafael, 1 min): apresentar a equipe e o cenário de federação.
-2. **Arquitetura e fronteiras de confiança** (Rafael, 2 min): usuário, navegador, cliente, broker, IdP e API; explicar quem autentica e quem emite o token.
-3. **Configuração e autorização** (Breno, 3 min): realms, provedor, mappers e papéis; demonstrar a diferença entre discente e docente.
-4. **Fluxo de login com PKCE** (Nilson, 3 min): sequência pelo navegador e terminal; mostrar evidências de `state`, desafio PKCE e troca do código sem expor segredos.
-5. **Tokens e testes de segurança** (Nilson e Kauan, 3 min): explicar introspecção, audiência, adulteração e resultado dos experimentos efetivamente concluídos.
-6. **MFA, ameaças e conclusão** (Kauan, 3 min): mostrar o MFA se implementado, uma ameaça STRIDE, limitações e mudanças necessárias para produção.
+```bash
+./apresentacao/demonstracao.sh
+```
 
-## Demonstração
+O script solicita os segredos de `cliente-teste` e `api-notas` sem exibir a digitação, gera PKCE e uma URL para login. Após o retorno ao endereço `localhost:9999`, copie a URL do callback para o terminal. A conexão recusada nessa porta é esperada. O script mostra os campos selecionados do token e o resultado da introspecção sem imprimir os tokens completos.
 
-Preparar os serviços, os comandos e uma sessão de terminal legível antes de começar. Mostrar o login federado e interpretar a resposta da introspecção. Ter capturas de evidência disponíveis caso a demonstração falhe. Não exibir senhas, segredos ou tokens completos. Ajustar o roteiro aos resultados reais do laboratório.
+Para o fluxo de dispositivo:
 
-Cada integrante deve conhecer o laboratório inteiro. A equipe deve fazer ao menos uma pergunta a outra equipe.
+```bash
+./apresentacao/demonstracao-dispositivo.sh
+```
+
+O script consulta o estado antes da autorização, solicita que o usuário abra a URL no navegador e confirme o consentimento e, após o intervalo indicado pelo servidor, informa se recebeu os tokens.
+
+Os segredos são obtidos no console do broker, na aba Credentials de cada cliente. Não os registre no repositório nem os exiba em capturas de tela. As exportações parciais dos realms não incluem usuários nem permitem recuperar os segredos mascarados; ao restaurá-las, recrie as contas e configure os segredos correspondentes.
